@@ -1,5 +1,10 @@
 import { useEffect, useState } from "react";
-import { getAllStudents, deleteStudentById } from "../api/student";
+import {
+  getAllStudents,
+  getStudentById,
+
+  deleteStudentById
+} from "../api/student";
 
 export interface Student {
   id: number;
@@ -20,6 +25,7 @@ const StudentTable = () => {
 
   useEffect(() => {
     fetchStudents();
+    getStudentById(2); 
   }, []);
 
   const handleDeleteClick = (id: number) => {
@@ -32,12 +38,14 @@ const StudentTable = () => {
       await deleteStudentById(selectedId);
       setShowModal(false);
       setSelectedId(null);
-      fetchStudents(); // 🔄 Cập nhật lại danh sách
+      fetchStudents();
     }
   };
 
   return (
     <div>
+      <h3 style={{ marginBottom: "16px" }}>Danh sách sinh viên</h3>
+
       <table style={{ width: "100%", borderCollapse: "collapse" }}>
         <thead style={{ backgroundColor: "#f2f2f2" }}>
           <tr>
@@ -58,7 +66,7 @@ const StudentTable = () => {
               <td style={tdStyle}>{s.address}</td>
               <td style={tdStyle}>{s.phone}</td>
               <td style={tdStyle}>
-                <button style={iconBtn}>✏️</button>
+                <button style={iconBtn} onClick={() => getStudentById(s.id)}>✏️</button>
                 <button style={iconBtn} onClick={() => handleDeleteClick(s.id)}>🗑️</button>
               </td>
             </tr>
@@ -68,7 +76,6 @@ const StudentTable = () => {
 
       <p style={{ marginTop: "10px" }}>Hiển thị {students.length}/10 bản ghi</p>
 
-      {/* Modal xác nhận xóa */}
       {showModal && selectedId !== null && (
         <div style={overlay}>
           <div style={modal}>
