@@ -1,0 +1,40 @@
+{
+  "student": [
+    {
+      "id": "1",
+      "student_name": "Nguyễn Văn A",
+      "email": "a@example.com",
+      "address": "Hà Nội",
+      "phone": "0123456789",
+      "status": true,
+      "created_at": "01/09/2023"
+    },
+    {
+      "id": "3",
+      "student_name": "Lê Văn C",
+      "email": "c@example.com",
+      "address": "Đà Nẵng",
+      "phone": "0911222333",
+      "status": true,
+      "created_at": "03/09/2023"
+    },
+    {
+      "id": "4",
+      "student_name": "Phạm Thị D",
+      "email": "d@example.com",
+      "address": "Cần Thơ",
+      "phone": "0933444555",
+      "status": true,
+      "created_at": "04/09/2023"
+    },
+    {
+      "id": "5",
+      "student_name": "Hoàng Văn E",
+      "email": "e@example.com",
+      "address": "Huế",
+      "phone": "0966677888",
+      "status": false,
+      "created_at": "05/09/2023"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "product": [
+    {
+      "id": 1,
+      "productName": "Chuột gaming",
+      "image": "https://cdn2.cellphones.com.vn/x/media/catalog/product/c/h/chuot-gaming-khong-day-e-dra-em624w_6_.png",
+      "price": 500000,
+      "quantity": 10,
+      "created_at": "01/09/2025"
+    },
+    {
+      "id": 2,
+      "productName": "Bàn phím cơ",
+      "image": "https://akko.vn/wp-content/uploads/2022/11/ban-phim-co-akko-pc98b-plus-black-gold-001.jpg",
+      "price": 800000,
+      "quantity": 5,
+      "created_at": "02/09/2025"
+    },
+    {
+      "id": 3,
+      "productName": "Tai nghe Bluetooth",
+      "image": "https://cdn2.fptshop.com.vn/unsafe/564x0/filters:quality(80)/Uploads/images/2015/VuTT29/13-tai-nghe-bluetooth-havit-tw903-01.jpg",
+      "price": 600000,
+      "quantity": 8,
+      "created_at": "03/09/2025"
+    },
+    {
+      "id": 4,
+      "productName": "Iphone 17",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu_vZDCvtKXzGg1yMmlxGES88uI0g5v184hQ&s",
+      "price": 3000000,
+      "quantity": 3,
+      "created_at": "04/09/2025"
+    },
+    {
+      "id": 5,
+      "productName": "Laptop gaming",
+      "image": "https://product.hstatic.net/200000837185/product/laptopgamingasusrogstrixg16g614jv-n4455w_3de755e1008d4b15aa11503f9e4e9af0_master.png",
+      "price": 2500000,
+      "quantity": 6,
+      "created_at": "05/09/2025"
+    }
+  ]
+}
